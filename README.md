@@ -42,7 +42,7 @@
 
 1. Cloner ce dépôt :  
     ```bash
-    git clone https://github.com/ton-organisation/migration-mongodb.git
+    git clone https://github.com/Livitah/migration-mongodb.git
     cd migration-mongodb
     ```
 
